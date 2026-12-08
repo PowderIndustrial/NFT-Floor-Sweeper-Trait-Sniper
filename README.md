@@ -26,4 +26,4 @@
 Ready to start sniping? Get the latest version of the application from the official release page.
 
 👉 **[Download from Releases](../../releases)**
-                 
+                  
